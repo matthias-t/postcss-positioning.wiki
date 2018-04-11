@@ -203,6 +203,10 @@ Notice how the fact that the element's width takes up the whole space is explici
 
 ## 3.2 &nbsp;First and last margins
 
+You can specify two optional values after `align`, the space before the first child and after the last child.
+
+***
+
 Suppose you are in same situation as before, but you'd like the first and last elements to touch the container. You could use the `:first-child` and `:last-child` pseudo-selectors, but they are *way* too inconvenient. Luckily, postcss-positioning provides a shortcut for this purpose.
 
 #### Without postcss-positioning
@@ -227,5 +231,3 @@ Suppose you are in same situation as before, but you'd like the first and last e
     vertical: 20px 200px 0 align 0 0;
 }
 ```
-
-You can specify two optional values after `align`, the space before the first child and after the last child.
