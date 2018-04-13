@@ -1,3 +1,3 @@
 - [Setup](https://github.com/matthias-t/postcss-positioning/wiki/Setup)
-- [Documentation](https://github.com/matthias-t/postcss-positioning/wiki/Reference)
+- [Documentation](https://github.com/matthias-t/postcss-positioning/wiki/Documentation)
 
