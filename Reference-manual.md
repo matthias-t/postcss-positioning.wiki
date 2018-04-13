@@ -1,59 +1,18 @@
 ## Table of contents
 
-#### 1 &nbsp; [Getting Started](#1--getting-started-1)
- &nbsp; 1.1 &nbsp;[Installation](#11-installation) <br>
- &nbsp; 1.2 &nbsp;[Usage](#12-usage) <br>
- &nbsp; 1.3 &nbsp;[Options](#13-options)
+#### 1 &nbsp; [Syntax](#1--syntax-1)
+ &nbsp; 1.1 &nbsp;[`horizontal` and `vertical`](#11-horizontal-and-vertical) <br>
+ &nbsp; 1.2 &nbsp;[Stretch units](#12-stretch-units) <br>
+ &nbsp; 1.3 &nbsp;[Padding](#13-padding)
 
-#### 2 &nbsp; [Syntax](#2--syntax-1)
- &nbsp; 2.1 &nbsp;[`horizontal` and `vertical`](#21-basic-syntax) <br>
- &nbsp; 2.2 &nbsp;[Stretch units](#22-stretch-units) <br>
- &nbsp; 2.3 &nbsp;[Padding](#23-stretch-units)
-
-#### 3 &nbsp;[`align`](#2--align-1)
- &nbsp; 3.1 &nbsp;[The `align` keyword](#31-the-align-keyword) <br>
- &nbsp; 3.2 &nbsp;[First and last margins](#32-spacing-the-first-and-last-children)
+#### 2 &nbsp;[`align`](#2--align-1)
+ &nbsp; 2.1 &nbsp;[The `align` keyword](#21-the-align-keyword) <br>
+ &nbsp; 2.2 &nbsp;[First and last margins](#22-first-and-last-margins)
 
 
+# 1 &nbsp; Syntax
 
-# 1 &nbsp; Getting Started
-
-## 1.1 &nbsp;Installation
-```bash
-npm install postcss-positioning --save-dev
-```
-
-## 1.2 &nbsp;Usage
-```js
-postcss = require('postcss')
-positioning = require('postcss-positioning')
-
-postcss([
-    positioning({
-        strict: true,
-        dev: false
-    })
-])
-```
-See [PostCSS] docs for examples for your environment.
-
-## 1.3 &nbsp;Options
-
-*Note: options are currently unimplemented*
-
-#### `strict`
-
-Warn when using properties that may interfere with PostCSS-Positioning like `width` and `height`.
-
-#### `dev`
-
-Visualize how all elements are positioned on the page. Great for debugging or showcasing your work.
-
-
-
-# 2 &nbsp; Syntax
-
-## 2.1 &nbsp;`horizontal` and `vertical`
+## 1.1 &nbsp;`horizontal` and `vertical`
 
 ```css
 .element {
@@ -91,7 +50,7 @@ Well, there's [lots of ways](https://stackoverflow.com/questions/19461521/how-to
 The childrens position should not be defined by style on the parent.
 
 
-## 2.2 &nbsp;Stretch units
+## 1.2 &nbsp;Stretch units
 
 > "*Huh, what is `1s`?*"
 
@@ -115,7 +74,7 @@ Want an element to take up two thirds of the space of its container to the right
 When you specify lengths with stretch units, the remaining space will be distributed between them.
 
 
-## 2.3 &nbsp;Padding
+## 1.3 &nbsp;Padding
 
 > "*How can I achieve padding?*"
 
@@ -169,9 +128,9 @@ Sounds to me like you actually have two elements. Your parent, and your text. An
 You may think this is cluttered, or too explicit. You mustn't agree with this. I think there are two elements there, so I want to have two elements in the markup.
 
 
-# 3 &nbsp;`align`
+# 2 &nbsp;`align`
 
-## 3.1 &nbsp;The `align` keyword
+## 2.1 &nbsp;The `align` keyword
 
 `align`: elements should follow one another on this axis.
 
@@ -201,7 +160,7 @@ Let's say you're trying to vertically align elements one after another in a cont
 Notice how the fact that the element's width takes up the whole space is explicit. Also note that this is a pretty simple example, where vanilla CSS remains pretty much uncluttered. It would be less so if the element also had to be horizontally centered and take up half the space (`horizontal: 1s 2s 1s;`).
 
 
-## 3.2 &nbsp;First and last margins
+## 2.2 &nbsp;First and last margins
 
 You can specify two optional values after `align`, the space before the first child and after the last child.
 
