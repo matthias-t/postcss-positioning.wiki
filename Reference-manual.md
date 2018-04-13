@@ -5,7 +5,7 @@
  &nbsp; 1.2 &nbsp;[Stretch units](#12-stretch-units) <br>
  &nbsp; 1.3 &nbsp;[Padding](#13-padding)
 
-#### 2 &nbsp;[`align`](#2--align-1)
+#### 2 &nbsp;[`align`](#2-align-1)
  &nbsp; 2.1 &nbsp;[The `align` keyword](#21-the-align-keyword) <br>
  &nbsp; 2.2 &nbsp;[First and last margins](#22-first-and-last-margins)
 
