@@ -1,0 +1,51 @@
+## Table of contents
+
+#### 1 &nbsp; [Installation](#1--installation-1)
+ &nbsp; 1.1 &nbsp;[PostCSS](#11-postcss) <br>
+ &nbsp; 1.2 &nbsp;[postcss-positioning](#12-postcss-positioning)
+
+#### 2 &nbsp; [Options](#2--options-1)
+
+
+# 1 &nbsp; Installation
+
+## 1.1 &nbsp;PostCSS
+
+[postcss]: https://github.com/postcss/postcss
+[setup]:   https://github.com/postcss/postcss#usage
+
+`postcss-positioning` is a plugin for [PostCSS][postcss], a CSS post-processing tool, that you probably already use for [autoprefixer](https://github.com/postcss/autoprefixer). If not, you can find instructions on how to setup PostCSS for your environment in its [repository][setup].
+
+## 1.2 &nbsp;postcss-positioning
+First, install postcss-positioning and its peerDependencies.
+```bash
+npm install --save-dev postcss-positioning postcss-autoreset postcss-calc
+```
+Then, add them as a plugin to your PostCSS setup. For example, if you are using Webpack, your `.postcss.config.js` could look like:
+```js
+module.exports = {
+    plugins: [
+        require('postcss-positioning')({ /* options */ }),
+        require('postcss-calc'),
+        require('postcss-autoreset')({ reset: 'initial' })
+    ]
+}
+```
+Note that [postcss-calc](https://github.com/postcss/postcss-calc) and [postcss-autoreset](https://github.com/maximkoretskiy/postcss-autoreset) have to run *after* postcss-positioning. 
+
+
+# 2 &nbsp; Options
+
+*Note: options are currently unimplemented*
+
+#### `strict`
+
+> Boolean. Default is `false`
+
+Warn when using properties that may interfere with postcss-positioning, like `width`, `height`, `position`, `margin`...
+
+#### `dev`
+
+> Boolean. Default is `false`
+
+Visualize how all elements are positioned on the page, to debug or showcase your work.
