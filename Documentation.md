@@ -58,6 +58,8 @@ Sometimes, you do not want to specify exact values for lengths, but you are inte
 
 That's essentially what happens when you center stuff — you don't care how long exactly the space before and after the element is. But you want to express that they should be equal.
 
+When you specify lengths with stretch units, the remaining space will be distributed between them. **At least one length on each axis has to be a stretch length**.
+
 ***
 
 Want an element to take up two thirds of the space of its container to the right?
@@ -70,9 +72,6 @@ Want an element to take up two thirds of the space of its container to the right
   vertical: 0 1s 0;
 }
 ```
-
-When you specify lengths with stretch units, the remaining space will be distributed between them.
-
 
 ## 1.3 &nbsp;Padding
 
