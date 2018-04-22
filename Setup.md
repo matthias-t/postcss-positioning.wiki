@@ -37,6 +37,12 @@ Note that [postcss-calc](https://github.com/postcss/postcss-calc) has to run *af
 
 *Note: options are currently unimplemented*
 
+#### `reset`
+
+> Boolean. Default is `true`
+
+Prepend a [CSS reset](https://github.com/shannonmoeller/reset-css). Without the reset, default margins and padding might alter the positioning.
+
 #### `dev`
 
 > Boolean. Default is `false`
