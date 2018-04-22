@@ -38,14 +38,17 @@ Note that [postcss-calc](https://github.com/postcss/postcss-calc) and [postcss-a
 
 *Note: options are currently unimplemented*
 
-#### `strict`
-
-> Boolean. Default is `false`
-
-Warn when using properties that may interfere with postcss-positioning, like `width`, `height`, `position`, `margin`...
-
 #### `dev`
 
 > Boolean. Default is `false`
 
 Visualize how all elements are positioned on the page, to debug or showcase your work.
+
+#### `warn`
+
+> String. `'all'`, `'same'` or `'none'`. Default is `'same'`
+
+Warn when using properties that may interfere with postcss-positioning, like `width`, `height`, `position`, `margin`...
+- `'all'`: always warn
+- `'same'`: only warn when `horizontal` or `vertical` are used on the same element
+- `'none'` or `false`: never warn
