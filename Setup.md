@@ -17,21 +17,20 @@
 `postcss-positioning` is a plugin for [PostCSS][postcss], a CSS post-processing tool, that you probably already use for [autoprefixer](https://github.com/postcss/autoprefixer). If not, you can find instructions on how to setup PostCSS for your environment in its [repository][setup].
 
 ## 1.2 &nbsp;postcss-positioning
-First, install postcss-positioning and its peerDependencies.
+First, install postcss-positioning and its peerDependency.
 ```bash
-npm install --save-dev postcss-positioning postcss-autoreset postcss-calc
+npm install --save-dev postcss-positioning postcss-calc
 ```
 Then, add them as a plugin to your PostCSS setup. For example, if you are using Webpack, your `.postcss.config.js` could look like:
 ```js
 module.exports = {
     plugins: [
         require('postcss-positioning')({ /* options */ }),
-        require('postcss-calc'),
-        require('postcss-autoreset')({ reset: 'initial' })
+        require('postcss-calc')
     ]
 }
 ```
-Note that [postcss-calc](https://github.com/postcss/postcss-calc) and [postcss-autoreset](https://github.com/maximkoretskiy/postcss-autoreset) have to run *after* postcss-positioning. 
+Note that [postcss-calc](https://github.com/postcss/postcss-calc) has to run *after* postcss-positioning. 
 
 
 # 2 &nbsp; Options
