@@ -35,7 +35,7 @@ Note that [postcss-calc](https://github.com/postcss/postcss-calc) has to run *af
 
 # 2 &nbsp; Options
 
-*Note: options are currently unimplemented*
+*Note: `dev` and `warn` options are currently unimplemented*
 
 #### `reset`
 
