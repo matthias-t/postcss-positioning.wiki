@@ -2,8 +2,7 @@
 
 #### 1 &nbsp; [Syntax](#1--syntax-1)
  &nbsp; 1.1 &nbsp;[`horizontal` and `vertical`](#11-horizontal-and-vertical) <br>
- &nbsp; 1.2 &nbsp;[Stretch units](#12-stretch-units) <br>
- &nbsp; 1.3 &nbsp;[Padding](#13-padding)
+ &nbsp; 1.2 &nbsp;[Stretch units](#12-stretch-units)
 
 #### 2 &nbsp;[`align`](#2-align-1)
  &nbsp; 2.1 &nbsp;[The `align` keyword](#21-the-align-keyword) <br>
@@ -72,60 +71,6 @@ Want an element to take up two thirds of the space of its container to the right
   vertical: 0 1s 0;
 }
 ```
-
-## 1.3 &nbsp;Padding
-
-> "*How can I achieve padding?*"
-
-Let's say you have an element. There should be space between your element and the text inside it. So you want text inside it that has not the same size as your element.
-
-Sounds to me like you actually have two elements. Your parent, and your text. And they have different sizes. And you want to 'cheat' to have one less element in your markup. *You should have two elements where you can see two elements.*
-
-***
-
-#### Without postcss-positioning
-
-<img alt="p with padding" src="https://github.com/matthias-t/postcss-positioning/blob/master/img/illustration4.svg" width="65%">
-
-```html
-<div class="parent">
-    I am a cheater. I should be two elements.
-</div>
-```
-```css
-.parent {
-    width: 200px;
-    height: 200px;
-    padding: 20px;
-}
-```
-
-#### With postcss-positioning
-
-<img alt="p inside div with margin" src="https://github.com/matthias-t/postcss-positioning/blob/master/img/illustration3.svg" width="65%">
-
-
-```html
-<div class="parent">
-    <p>
-        I am explicitly a different size than my parent.
-    </p>
-</div>
-```
-```css
-.parent {
-    horizontal: 0 200px 0;
-    vertical: 0 200px 0;
-}
-
-.parent p {
-    horizontal: 20px 1s 20px;
-    vertical: 20px 1s 20px;
-}
-```
-
-You may think this is cluttered, or too explicit. You mustn't agree with this. I think there are two elements there, so I want to have two elements in the markup.
-
 
 # 2 &nbsp;`align`
 
