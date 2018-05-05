@@ -28,12 +28,18 @@ npm install
 
 ## Scripts
 #### Build, test and lint
+> Run this every time before you commit
 ```
-npm run test
+npm run checks
 ```
 #### Build
 ```
 npm run build
+```
+#### Build and test
+> Note: running the build before the tests is mandatory because the tests test the build.
+```
+npm run test
 ```
 #### Lint
 ```
