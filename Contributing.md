@@ -19,6 +19,7 @@ npm install
 ```
 
 ## General
+- Read the [internal documentation](https://github.com/matthias-t/postcss-positioning/wiki/Internal-documentation)
 - `postcss-positioning` uses [Babel](https://github.com/babel/babel) to build, [Jest](https://github.com/facebook/jest) to test and [ESLint](https://github.com/eslint/eslint) to lint.
 - Source code is in `src/`
 - Tests are in `test/`
