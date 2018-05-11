@@ -9,6 +9,9 @@
  &nbsp; 2.2 &nbsp;[First and last margins](#22-first-and-last-margins)
 
 
+---
+
+
 # 1 &nbsp; Syntax
 
 ## 1.1 &nbsp;`horizontal` and `vertical`
