@@ -6,6 +6,8 @@
 
 #### 2 &nbsp; [Options](#2--options-1)
 
+---
+
 
 # 1 &nbsp; Installation
 
