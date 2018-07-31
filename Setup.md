@@ -41,9 +41,13 @@ Note that [postcss-calc](https://github.com/postcss/postcss-calc) has to run *af
 
 #### `reset`
 
-> Boolean. Default is `true`
+> `false`, `'minimal'` or `'full'`. Default is `'minimal'`
 
-Prepend a [CSS reset](https://github.com/shannonmoeller/reset-css). Without the reset, default margins and padding might alter the positioning.
+Prepend a CSS reset. Without the reset, default margins and padding might alter the positioning.
+
+- `false`: Don't prepend anything
+- `'minimal'`: Reset margin, padding and borders
+- `'full'`: Prepend a full [CSS reset](https://github.com/shannonmoeller/reset-css)
 
 #### `dev`
 
